@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(
+    to right,
+    #a50000 0%,
+    #2d1809 40%,
+    #000000 50%,
+    #2d1809 60%,
+    #a50000 100%
+  );
+}
+
+/* NAVBAR */
+.navbar-box {
+  position: relative;
+  width: 90%;
+  margin: 20px auto 0 auto;
+  background: #a50000;
+  padding: 15px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Ensure Navbar Links are White and have Pointer Cursor */
+.navbar .menu li {
+  color: white; /* Forced white */
+  cursor: pointer; /* Hand icon */
+  list-style: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.navbar .menu li:hover {
+  color: #f5f5f5;
+  transform: scale(1.1);
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  top: -80px;
+  text-align: center;
+  margin-top: 160px; /* Adjusted to prevent overlap */
+  margin-bottom: 50px;
+}
+
+.tag {
+  border: 1px solid white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.main-text {
+  position: relative;
+  top: -50px;
+  font-size: 60px;
+  font-weight: bold;
+  margin: 20px 0;
+  margin-top: 50px;
+}
+
+.desc {
+  position: relative;
+  top: -40px;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: -20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.buttons button {
+  padding: 18px 35px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: 1px solid white;
+  background: rgba(234, 230, 230, 0.894);
+  cursor: pointer; /* Ensure pointer cursor */
+  transition: all 0.3s;
+}
+
+.buttons button:hover {
+  background: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* MODAL BACKGROUND */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8); /* Darkened for better focus */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 80px;
+  z-index: 2000;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* MODAL BOX */
+.modal-content {
+  background: white;
+  color: black;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-content input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #8B0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* CLOSE BUTTON (X) */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  user-select: none; /* Prevents text highlighting cursor */
+}
+
+/* MOBILE MENU (Hamburger) */
+.menu-icon {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  z-index: 100;
+}
+
+.mobile-dashboard {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  background: #1a1a1a;
+  padding: 50px 20px;
+  box-shadow: -5px 0 20px rgba(0,0,0,0.5);
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.mobile-dashboard ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Ensure mobile menu links are white */
+.mobile-dashboard li, .mobile-dashboard li a {
+  color: white !important;
+  text-decoration: none;
+  margin: 25px 0;
+  font-size: 20px;
+  cursor: pointer;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+  .navbar .menu {
+    display: none;
+  }
+}

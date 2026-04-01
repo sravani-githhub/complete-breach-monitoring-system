@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSI Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar-box">
+  <div class="navbar">
+    <h1 class="logo">CSI.Board</h1>
+    <ul class="menu">
+      <li>Home</li>
+      <li>Verify Members</li>
+      <li>About Us</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+</nav>
+
+<div class="menu-icon" onclick="toggleMenu()">
+  ☰
+</div>
+
+<div id="mobileMenu" class="mobile-dashboard hidden">
+  <span class="close-menu" onclick="toggleMenu()">X</span>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#">Verify Members</a></li>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Contact</a></li>
+    <li id="mobileAuthLink"></li>
+  </ul>
+</div>
+
+<div id="mobileDashboard" class="mobile-dashboard hidden">
+  <ul>
+    <li>Home</li>
+    <li>Verify Members</li>
+    <li>About Us</li>
+    <li>Contact</li>
+  </ul>
+</div>
+
+<section class="hero">
+  <p class="tag">Cyber Solutions & Information Board (CSIB)</p>
+
+  <div class="vertical-line"></div>
+  
+  <h1 class="main-text">
+    Empowering <br> Cybersecurity <br> Excellence
+  </h1>
+
+  <p class="desc">
+    Monitor your email for breaches and stay safe with real-time alerts.
+  </p>
+
+  <div class="buttons" id="navAuthButtons">
+    <button onclick="openModal('signup')">Sign Up</button>
+    <button onclick="openModal('login')">Login</button>
+  </div>
+</section>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">×</span>
+
+    <div id="signupForm">
+      <h2>Sign Up</h2>
+      <input type="text" id="name" placeholder="Name">
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="signup()">Create Account</button>
+      <p onclick="switchForm('login')" style="cursor:pointer; color: blue; text-decoration: underline; margin-top: 10px;">
+        Already have account? Login
+      </p>
+    </div>
+
+    <div id="loginForm" class="hidden">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p onclick="switchForm('signup')" style="cursor:pointer; color: blue; text-decoration: underline; margin-top: 10px;">
+        Don't have account? Sign Up
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
